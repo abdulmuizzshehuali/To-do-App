@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="background">
+        
+        <!--Left Side Div-->
+        <div class="nav show">
+            <h1>To-do App</h1>
+            <div class="navCover">
+              <div class="navBars"></div>
+              <div class="navBars"></div>
+              <div class="navBars"></div>
+            </div>
+            <button class="title active">
+                <img class="img1" src="./documents/list.svg">To-do List
+            </button>
+            <button class="title" id="second">
+                <img class="img2" src="./documents/notes 2.svg">Sticky Notes
+            </button>
+            <div class="stats">
+                <h3>Your Progress</h3>
+                <p class="tasks" id="complete">Completed Tasks</p>
+                <p class="counts completed">0/0</p>
+                <div class="bar">
+                    <div class="surge"></div>
+                </div>
+                <p class="tasks" id="total">Total Tasks</p>
+                <p class="counts total">0</p>
+            </div>
+            <div class="line"></div>
+            <p class="footer">By Abdulmuizz</p>
+        </div>
+
+        <!-- Right Side Div -->
+        <div class="rightSide">
+        <div class="heading">
+            <div class="mainHeading">
+            <h2 class="mainTitle">To-do App</h2>
+            <div class="navCover2">
+              <div class="navBars2"></div>
+              <div class="navBars2"></div>
+              <div class="navBars2"></div>
+            </div>
+            </div>
+            <div class="textContainer">
+                <h2 class="greeting">Good Morning</h2>
+                <p class="date">Thursday, September 3, 2026</p>
+            </div>
+            <div class="space">
+                <h2>Workspace</h2>
+            </div>
+        </div>
+        <div class="backgroundTask">
+            <!--Todo List Cover-->
+            <div class="cover">
+                <h2 class="head">My To-Do List</h2>
+                <div class="space2">
+                    <h2 id="activeTask">0 Active</h2>
+                </div>
+                <div class="box">
+                <form id="itask" autocomplete="off">
+                    <input type="text" id="field" placeholder="What needs to be done today?" required>
+                    <input type="submit" class="addTask" value="+ Add Task">
+                </form>
+                </div>
+                <div class="actions">
+                    <button class="action default">All</button>
+                    <button class="action" id="nd">Active</button>
+                    <button class="action" id="rd">Completed</button>
+                </div>
+                <div class="line2"></div>
+                <div class="taskContainer">
+                 <div class="addedTask taskTemplate">
+                    <label id="check">
+                        <input type="checkbox" class="checkk"><span class="taskText">Coding</span>
+                    </label>
+                    <div class="dCover">
+                    <img src="./documents/delete.svg" class="delete">
+                    </div>
+                 </div>
+                </div>
+                <p class="footerText">No tasks yet. Add one above to get started!</p>
+            </div>
+            <!--Notes Cover-->
+            <div class="secondCover">
+                <h2 class="head">My Notes</h2>
+                <p class="message">Feature still under development!</p>
+                <div class="line2"></div>
+                <p class="footer">Developer: Abdulmuizz Ali</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>

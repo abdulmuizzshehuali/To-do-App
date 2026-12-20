@@ -1,0 +1,640 @@
+body{
+    margin: 0;
+    overflow: hidden;
+    height: 100%;
+}
+.background{
+    background-color: whitesmoke;
+    width: auto;
+    height: 100vh;
+    display: flex;
+    position: relative;
+}
+.rightSide{
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+}
+.heading{
+    background-color: white;
+    width: 100%;
+    height: 15vh;
+    box-shadow: 0 0 1px black;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.backgroundTask{
+    height: 85vh;
+    width: 100%;
+    margin-left: 0;
+    min-height: 0;
+    position: relative;
+    overflow-y: auto;
+}
+.cover{
+    width: 75%;
+    height: 67vh;
+    position: absolute;
+    top: 10vh;
+    left: 12.5%;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.116);
+    border: rgba(199, 197, 197, 0.795) solid 0.7px;
+    background-color: white;
+    transition: transform 0.2s ease;
+}
+h1{
+    text-align: center;
+    color:rgb(12, 78, 199);
+    font-family:cursive;
+    font-size: 1.5rem;
+    margin-top: 30px;
+}
+.nav{
+    background-color: white;
+    width: 30%;
+    height: 100vh;
+    box-shadow: 0 0 1px black;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-shrink: 0;
+    transform: translateX(0);
+    transition: transform 0.4s ease;
+    z-index: 1;
+}
+.show{
+    transform: translateX(-100%);
+}
+.navBars{
+    background-color:rgba(0, 0, 0, 0.5);
+    width: 70%;
+    height: 13%;
+    border-radius: 15px;
+}
+.navCover{
+    width: 11%;
+    height: 5%;
+    display: flex;
+    gap: 0.6vh;
+    flex-direction: column;
+    background-color: whitesmoke;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    position: absolute;
+    left: 9%;
+    top: 33px;
+    transition: transform 0.1s ease;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.295);
+}
+.navCover:hover{
+    border: 1px solid rgb(12, 77, 199);
+    background-color: white;
+}
+.stats{
+    background-color: whitesmoke;
+    width: 80%;
+    height: 22vh;
+    position: absolute;
+    top: 62vh;
+    border-radius: 15px;
+}
+.line{
+    background-color: rgba(199, 197, 197, 0.753);
+    height: 1px;
+    width: 80%;
+    position: absolute;
+    top: 88vh;
+}
+.footer{
+    text-align: center;
+    position: absolute;
+    margin: 0;
+    top: 90vh;
+    color: rgb(12, 78, 199);
+    font-family:cursive;
+    font-size: 0.9rem;
+}
+.space{
+    background-color: whitesmoke;
+    border-radius: 30px;
+    height: 5vh;
+    width: 10%;
+    position: relative;
+    left: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    color:rgb(12, 78, 199);
+    font-family:cursive;
+    font-size: 1rem;
+}
+.title{
+    width: 75%;
+    height: 7vh;
+    position: absolute;
+    border-radius: 10px;
+    top: 20vh;
+    display: flex;
+    align-items: center;
+    border: none;
+    background-color:transparent;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: rgba(0, 0, 0, 0.637);
+}
+.active {
+    background-color: rgb(12, 78, 199);
+    color: white;
+    box-shadow: 0 7px 10px rgba(12, 77, 199, 0.288);
+}
+img{
+    width: 20px;
+    margin-left: 5vh;
+    margin-right: 1vh;
+}
+#second{
+    top: 27.5vh;
+}
+.tasks{
+    text-align: left;
+    left: 3.85vh;
+    color:rgba(0, 0, 0, 0.637);
+    font-size: 0.8rem;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    bottom: 2.5vh;
+}
+h3{
+    text-align: left;
+    margin-left: 3.85vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color:rgb(12, 78, 199);
+}
+.bar{
+    background-color: rgba(83, 122, 151, 0.295);
+    height: 7px;
+    width: 85%;
+    position: relative;
+    left: 3.85vh;
+    border-radius: 15px;
+    bottom: 3.6vh;
+    overflow: hidden;
+}
+.surge{
+    width: 0;
+    height: 100%;
+    background-color: rgb(12, 78, 199);
+    transition: width 0.5s ease;
+}
+#complete{
+    bottom: 3px;
+}
+.head{
+    text-align:left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    margin-left: 5%;
+    margin-top: 5vh;
+    color: rgb(8, 8, 8);
+}
+#itask{
+    width: 100%;
+}
+#field{
+    height: 7vh;
+    width: 65%;
+    border-radius: 10px;
+    margin-left: 5%;
+    border: 0.5px solid rgba(0, 0, 0, 0.288);
+    background-color:whitesmoke;
+    padding-left: 3vh;
+    font-size: 0.9rem;
+}
+#field:focus{
+    outline: 1px solid rgb(12, 78, 199);
+    box-shadow: 0 0 5px rgba(0, 0, 255, 0.363);
+}
+.addTask{
+   height: 7.5vh;
+   width: 22%;
+   border-radius: 10px;
+   border: none;
+   font-family: Arial, Helvetica, sans-serif;
+   background-color:rgb(12, 78, 199);
+   color: white;
+   font-weight: bold;
+   transition: transform 0.1s ease;
+}
+.addTask:hover{
+    box-shadow: 0 3px 10px rgba(12, 77, 199, 0.288);
+    background-color:rgb(12, 70, 170);
+}
+.shrink{
+    transform: scale(0.95);
+}
+.box{
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+.action{
+   height: 5vh;
+   width: 8vh;
+   border-radius: 30px;
+   border: none;
+   font-weight: bold;
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: white;
+   color:rgba(0, 0, 0, 0.637);
+   
+}
+.hoverr{
+    color:rgb(12, 78, 199);
+    background-color: whitesmoke;
+}
+.default{
+    background-color:rgb(12, 78, 199);
+    color: white;
+}
+.actions{
+    display: flex;
+    gap: 10px;
+    margin-left: 5%;
+    margin-top: 3vh;
+}
+#nd{
+    width: 12vh;
+}
+#rd{
+    width: 16vh;
+}
+.line2{
+    background-color: rgba(199, 197, 197, 0.753);
+    height: 1px;
+    width: 89%;
+    margin-left: 5%;
+    margin-right: 6%;
+    margin-top: 3vh;
+}
+.footerText{
+    color:rgba(0, 0, 0, 0.637);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 20vh;
+}
+.space2{
+    background-color: whitesmoke;
+    border-radius: 30px;
+    height: 5vh;
+    width: 10%;
+    bottom: 7.5vh;
+    position: relative;
+    left: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.space2 > h2{
+    font-size: 0.8rem;
+}
+.addedTask{
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.151);
+    width: 89%;
+    height: 10vh;
+    position: relative;
+    top: 3vh;
+    left: 5%;
+    display: none;
+    border-radius: 15px;
+    align-items: center;
+    padding-left: 2vh;
+    gap: 1vh;
+    transition: transform 0.2s ease;
+}
+.addedTask:hover{
+    border: 1px solid rgb(12, 78, 199);
+}
+.delete{
+    margin:0;
+    width: 2.5vh;
+    transition: all 0.1s ease;
+}
+.dCover{
+    background-color: white;
+    width: 5vh;
+    height: 5vh;
+    position: absolute;
+    left: 92%;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hover{
+    transform: scale(1.12);
+    background-color:rgba(202, 133, 133, 0.13);
+}
+#check{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vh;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#check input{
+    appearance: none;
+    height: 3.5vh;
+    width: 3.5vh;
+    border: 1px solid rgba(0, 0, 0, 0.288);
+    accent-color: rgb(12, 78, 199);
+    border-radius: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#check input:hover{
+    border: 2px solid rgb(12, 78, 199);
+    background-color: azure;
+}
+#check input:checked{
+    background-color: rgb(12, 78, 199);
+    border-color: rgb(12, 78, 199);
+}
+#check input:checked::after{
+    content: "✔";
+    color: white;
+}
+.strike{
+    text-decoration: line-through;
+    color: rgba(0, 0, 0, 0.404);
+}
+.taskContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 1.7vh;
+}
+.taskTemplate{
+    display: none;
+}
+.counts{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    position: relative;
+    bottom: 5vh;
+    right: 3.85vh;
+}
+.total{
+    bottom: 7vh;
+}
+.secondCover{
+    width: 75%;
+    height: 47vh;
+    position: absolute;
+    top: 10vh;
+    left: 12.5%;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.116);
+    border: rgba(199, 197, 197, 0.795) solid 0.7px;
+    background-color: white;
+    display: none;
+    transition: transform 0.2s ease;
+}
+.message{
+    position: relative;
+    top: 10vh;
+    text-align: center;
+    color:rgba(0, 0, 0, 0.637);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.15rem;
+}
+.secondCover > .footer{
+    position: relative;
+    top: 20vh;
+    left: 5vh;
+    text-align: left;
+}
+.secondCover > .line2{
+    position: relative;
+    top: 17vh;
+}
+.mainHeading{
+    display: flex;
+    align-items: center;
+    width: 100vh;
+    height: 15vh;
+    flex-direction: row;
+    position: absolute;
+}
+.navCover2{
+    width: 7vh;
+    height: 5vh;
+    display: flex;
+    gap: 0.6vh;
+    flex-direction: column;
+    background-color: whitesmoke;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    position: relative;
+    right: 15vh;
+    top: 0.5vh;
+    transition: transform 0.1s ease;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.295);
+}
+.navBars2{
+    background-color:rgba(0, 0, 0, 0.5);
+    width: 30px;
+    height: 4px;
+    border-radius: 15px;
+}
+.navCover2:hover{
+    border: 1px solid rgb(12, 77, 199);
+    background-color: white;
+}
+.mainTitle{
+    color:rgb(12, 78, 199);
+    font-family:cursive;
+    font-size: 2rem;
+    position: relative;
+    top: 0.5vh;
+    left: 30vh;
+}
+.textContainer{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    left: 65%;
+    justify-content: center;
+    position: absolute;
+}
+.greeting{
+    font-family: Arial, Helvetica, sans-serif;
+    white-space: nowrap;
+    font-size: 1.5rem;
+    color: black;
+    text-align: left;
+    margin: 0;
+}
+.date{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    color: rgba(0, 0, 0, 0.637);
+    text-align: left;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .greeting {
+        display: none;
+    }
+    .date {
+        display: none;
+    }
+    .nav{
+        display: flex;
+    }
+
+.backgroundTask{
+    width: 100%;
+    margin: 0;
+}
+.space{
+    width: 20%;
+    left: 75%;
+}
+h2{
+    font-size: 0.8rem;
+}
+.space2{
+    width: 20%;
+    left: 75%;
+}
+.space2 > h2{
+    font-size: 0.7rem;
+}
+.head{
+    font-size: 1.2rem;
+}
+.addTask{
+   width: 18%;
+   font-size: 0.67rem;
+}
+#field{
+    font-size: 0.8rem;
+}
+.action{
+    font-size: 0.7rem;
+}
+.footerText{
+    font-size: 0.8rem;
+}
+.message{
+    font-size: 0.8rem;
+}
+.mainHeading{
+    display: flex;
+}
+.mainTitle{
+    font-size: 1.2rem;
+    top: 0vh;
+    left: 15vh;
+}
+.navCover2{
+    width: 5vh;
+    height: 4vh;
+    right: 12vh;
+    gap: 0.5vh;
+}
+.navBars2{
+    width: 25px;
+    height: 3px;
+}
+h1{
+    display: none;
+}
+.navBars{
+    width: 25px;
+    height: 3px;
+}
+.navCover{
+    width: 5vh;
+    height: 4vh;
+    gap: 0.5vh;
+    left: 15%;
+}
+.title{
+    top: 15vh;
+    font-size: 0.5rem;
+}
+#second{
+    top: 24vh;
+}
+img{
+    margin-left: 2vh;
+}
+h3{
+    font-size: 0.8rem;
+    margin-left: 2.5vh;
+}
+.tasks{
+    left: 2.5vh;
+    font-size: 0.5rem;
+}
+.counts{
+    font-size: 0.5rem;
+    bottom: 3.5vh;
+    right: 2.5vh;
+}
+#total{
+    bottom: 1vh;
+}
+.bar{
+    height: 5px;
+    width: 80%;
+    left: 2.5vh;
+    bottom: 2vh;
+}
+.stats{
+    height: 18vh;
+    top: 62vh;
+}
+.line{
+    top: 82vh;
+}
+.footer{
+    top: 84vh;
+    font-size: 0.7rem;
+}
+.addedTask{
+    width: 87%;
+}
+#check input{
+    height: 3vh;
+    width: 3vh;
+}
+.taskText{
+    font-size: 0.7rem;
+}
+.dCover{
+    left: 89%;
+}
+}
